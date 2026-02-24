@@ -6,4 +6,4 @@ Aqui tienes el acceso directo a todas las secciones principales.
 
 [Arquitectura](./Arquitectura)
 
-[Documentacion](./Documentacion)
+[Documentación](./Documentación)
